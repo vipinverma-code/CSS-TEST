@@ -1,0 +1,18 @@
+h1{
+    color: red;
+    background-color: black;
+}
+h2{
+    color:purple;
+    background-color: white;
+}
+h3{
+    color:orange;
+}
+p{
+    color:orange;
+}
+button{
+    color:gold;
+    background-color: rgb(177, 6, 6);
+}

@@ -1,0 +1,26 @@
+h1{
+    color:rgb(255,0,0);
+    background-color: rgb(37, 35, 35);
+    font-family: arial; 
+}
+h2{
+    color:rgb(0,0,0)
+}
+h3{
+    color:rgb(0,255,0)
+}
+h4{
+    color:#000000;
+    font-family: Times New Roman;
+}
+h5{
+    color:#ff0000;
+}
+h6{
+    color:#5c4d4c;
+}
+p{
+    font-size: 25px;
+    font-family: Calibri;
+
+}
